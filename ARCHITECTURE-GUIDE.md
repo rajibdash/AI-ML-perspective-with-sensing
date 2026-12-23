@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/For-Software%20Architects-6A1B9A?style=flat-square" alt="For software architects">
   <a href="#8-hands-on-labs"><img src="https://img.shields.io/badge/Labs-2%20runnable-2E7D32?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Labs: 2 runnable"></a>
   <a href="#4-design-decisions"><img src="https://img.shields.io/badge/Decisions-6%20ADRs-E65100?style=flat-square" alt="Decisions: 6 ADRs"></a>
-  <a href="#10-sources"><img src="https://img.shields.io/badge/Sources-3GPP%20%7C%20ETSI%20%7C%20arXiv-00629B?style=flat-square" alt="Sources: 3GPP, ETSI, arXiv"></a>
+  <a href="#11-sources"><img src="https://img.shields.io/badge/Sources-3GPP%20%7C%20ETSI%20%7C%20arXiv-00629B?style=flat-square" alt="Sources: 3GPP, ETSI, arXiv"></a>
 </p>
 
 ---
@@ -34,7 +34,8 @@ A drone with no radio link of its own crosses a restricted area. No camera sees 
 7. [Security and privacy](#7-security-and-privacy)
 8. [Hands-on labs](#8-hands-on-labs)
 9. [From lab to real radio](#9-from-lab-to-real-radio)
-10. [Sources](#10-sources)
+10. [Vendor landscape](#10-vendor-landscape)
+11. [Sources](#11-sources)
 
 ---
 
@@ -198,7 +199,7 @@ Six decisions shape most of the system. Each is written as a short architecture 
 
 ### ADR 1: Where does raw data stop?
 
-- **Context:** raw samples need gigabits per second. One study estimates a range error of about 3.6 m at 300 Mbps and below 0.2 m at 3 Gbps for a small drone at 500 m. These are theoretical bounds, not measurements [Research: [S2](#10-sources)].
+- **Context:** raw samples need gigabits per second. One study estimates a range error of about 3.6 m at 300 Mbps and below 0.2 m at 3 Gbps for a small drone at 500 m. These are theoretical bounds, not measurements [Research: [S2](#11-sources)].
 - **Decision:** process raw samples at the radio site and send only detected paths or objects onward.
 - **Consequence:** you need computing power at each site, and discarded data cannot be reprocessed. Keep short, access-controlled captures for debugging.
 - **Revisit if:** several sites must be combined at signal level.
@@ -229,7 +230,7 @@ Six decisions shape most of the system. Each is written as a short architecture 
 
 - **Decision:** place each function at the slowest level that still meets its deadline.
 - **Consequence:** scarce site hardware is saved for work that needs it.
-- **Evidence:** one prototype measured a median closed loop of 4.6 ms between dApp and xApp. Its telemetry latency was 10.2 ms at the 95th percentile, so **design for the tail, not the median** [Research: [S3](#10-sources)].
+- **Evidence:** one prototype measured a median closed loop of 4.6 ms between dApp and xApp. Its telemetry latency was 10.2 ms at the 95th percentile, so **design for the tail, not the median** [Research: [S3](#11-sources)].
 
 ### ADR 5: Central or federated training?
 
@@ -421,7 +422,7 @@ Clutter removal ON
 
 Nokia Bell Labs reports detecting a small drone at up to **500 m**, the end of the flight route, using **unmodified commercial 5G hardware** amid strong clutter. The median range difference from the satellite navigation reference was **23 cm** in that test.
 
-The same paper reports **gaps in detection**, partly when the drone's speed toward or away from the radio fell below 5 m/s [Research: [S5](#10-sources)]. That is the weakness you can reproduce in Lab 1.
+The same paper reports **gaps in detection**, partly when the drone's speed toward or away from the radio fell below 5 m/s [Research: [S5](#11-sources)]. That is the weakness you can reproduce in Lab 1.
 
 ### 9.4 Architecture review checklist
 
@@ -437,7 +438,60 @@ The same paper reports **gaps in detection**, partly when the drone's speed towa
 
 ---
 
-## 10. Sources
+## 10. Vendor landscape
+
+Sensing is moving from research to products, so an architect will soon compare vendors. This chapter shows who is doing what, as of December 2026, and what to ask them.
+
+> **Read with care.** Most entries come from the vendors' own announcements and were not independently verified. The order is alphabetical and is not a ranking. Listing a vendor is not a recommendation.
+
+### 10.1 Network and chip vendors
+
+| Vendor | What it reports | Sensing setup | Stage |
+|---|---|---|---|
+| **Ericsson** | [ISAC System](https://www.telecomtv.com/content/5g/ericsson-brings-drone-detection-capabilities-to-mobile-networks-56572/) that tracks drones and other moving objects; trials with AT&T in Texas and Erillisverkot in Helsinki | Multi-static: sites at different places send and receive | Announced Nov 2026; sensing-only pilots from 2027, wider rollout from 2028 |
+| **Huawei** | [Publishes an article](https://www.huawei.com/en/huaweitech/publication/202601/ai-powered-low-altitude-networking) on China Mobile's low-altitude network, which combines 5G-A sensing, AI and other sensors | Base station sensing combined with radar and cameras | Operator deployments described; no Huawei product details in the article |
+| **Nokia** | [US government contract](https://www.telecomtv.com/content/5g/nokia-federal-solutions-awarded-department-of-war-rapid-contract-56684/) for an end-to-end prototype on its AI-RAN platform; Bell Labs [field test](https://arxiv.org/abs/2605.23561) up to 500 m | Bell Labs test: one site sends and receives | Prototype and research |
+| **NVIDIA** | [Aerial ISAC SDK](https://github.com/NVIDIA/aerial-isac-sdk) with sensing dApps, datasets and simulation | Uses uplink signals from phones (SRS) | Developer kit |
+| **Qualcomm** | [6G sensing research](https://www.qualcomm.com/research/6g/isac) and prototypes for detecting drones and vehicles | Base station and device-assisted modes | Research |
+| **Samsung** | [Trial with Verizon](https://news.samsung.com/global/samsung-and-verizon-complete-successful-isac-trial-over-virtualized-network-at-global-sports-event) that finds crowded areas at an event in Dallas | A radio unit listens to signals from a 5G phone; software runs on one server | Field trial, 2026 |
+| **ZTE** | [Airport network with China Unicom](https://www.theregister.com/2025/11/25/zte-launches-5g-a-isac-network/) in Dalian; claims up to 98% detection accuracy | Millimetre-wave base stations, combined with video and edge AI | Reported in operation since 2025 |
+
+### 10.2 Test equipment vendors
+
+| Vendor | Offering | Useful for |
+|---|---|---|
+| **Keysight** | [S8808A ISAC Channel Emulation Toolset](https://www.keysight.com/au/en/product/S8808A/isac-channel-emulation-toolset.html) *(seen in search results only; the page could not be opened for this review)* | Emulating targets and radio channels in the lab |
+| **Rohde & Schwarz** | [ISAC laboratory test platform](https://www.rohde-schwarz.com/6G-ISAC) | Repeatable sensing tests before field trials |
+
+### 10.3 What the announcements leave out
+
+We read the linked pages of Ericsson, Huawei, Nokia (contract), Qualcomm, Samsung and ZTE. **None of them states a false alarm rate.** Our [paper](PAPER.md#72-phase-error) shows why this matters: a system can find nearly every drone and still fill the map with false objects.
+
+Reported accuracy figures also cannot be compared directly. They come from different places, targets, frequencies and definitions.
+
+### 10.4 Questions to ask any vendor (Interpretation)
+
+| Question | Why it matters |
+|---|---|
+| What is the **false alarm rate**, and how is it defined? | Detection figures alone can hide a failing system |
+| What is the **slowest object** you detect, and how long must you observe it? | Hovering drones are a known blind spot |
+| How do you detect **calibration drift**, and what happens then? | Small errors can cause many false alarms |
+| Does the client learn when sensing is **paused or degraded**? | Silence must not be mistaken for safety |
+| Can the AI model be **replaced, tested and rolled back** separately? | Avoids being tied to one supplier's model |
+| Which interfaces are **standard**, and which are proprietary? | SEN2 is still open in places, and E3 is a proposal |
+| Where do **raw samples** go, and who can read them? | Privacy and data volume |
+| How much **communication capacity** does sensing use? | Both share the same radio |
+
+### 10.5 Staying vendor-neutral (Interpretation)
+
+1. **Own the contract.** Define requests, results and status messages yourself, based on the [service contract](#3-the-service-contract).
+2. **Use one adapter per vendor.** Convert every feed into the same detection format, with time, position and uncertainty.
+3. **Own the acceptance test.** Give all vendors the same scenes, including drift, interference and a hovering drone.
+4. **Keep your evidence.** Store test results and model versions in your own catalog, as [mlops](mlops/README.md) does.
+
+---
+
+## 11. Sources
 
 | ID | Source | Status |
 |:-:|---|---|
@@ -448,6 +502,7 @@ The same paper reports **gaps in detection**, partly when the drone's speed towa
 | **S5** | Saur et al., Nokia Bell Labs, [arXiv 2605.23561](https://arxiv.org/abs/2605.23561): drone detection field test | Preprint |
 | **S6** | Zhou et al., [arXiv 2601.03535](https://arxiv.org/abs/2601.03535): OpenISAC | Preprint |
 | **S7** | NVIDIA, [Aerial ISAC SDK v1.1.0](https://nvidia.github.io/aerial-isac-sdk/v1.1.0/README.html) | Vendor documentation |
+| **S8** | Vendor pages linked in [section 10](#10-vendor-landscape), read in December 2026 | Vendor announcements, not verified |
 
 The E3 interface, sensing dApps and the life cycle design in S2 and S3 are proposals, not approved O-RAN or 3GPP specifications. For the experiments behind the calibration advice, see the [research paper](PAPER.md). For the science behind the methods, see the [full research summary](AI-ML-Sensing-for-5G-6G-RAN.md).
 

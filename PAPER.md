@@ -63,13 +63,26 @@ The individual signal processing methods are established. The contribution lies 
 
 **The gap.** The architecture proposals focus on access, latency and life cycle. The detection literature studies uncertainty inside one algorithm. We connect the two by asking which *architecture* requirements follow from calibration failures.
 
+### 2.1 Vendor activity
+
+Vendors are turning sensing into products. The following statements are the vendors' own and were not independently verified.
+
+- **Ericsson** announced a multi-static ISAC system in November 2026. It expects sensing-only pilots in 2027 and broader deployment from 2028 [13].
+- **Nokia** received a US government contract to build an end-to-end sensing prototype [14]. Its research arm published the field test in [5].
+- **Samsung** and Verizon reported a trial that identifies crowded areas, using a radio unit that listens to transmissions from a 5G device [15].
+- **ZTE** and China Unicom reported a millimetre-wave sensing network at an airport, with a detection accuracy of up to 98% [16].
+- **Qualcomm** describes research prototypes for 6G sensing, including drone and vehicle detection [17].
+- **NVIDIA** offers a developer kit with sensing applications and recorded datasets [18].
+
+None of the announcements in [13]–[17] states a false alarm rate. Section 7 shows that detection figures alone can hide a failing system, so this omission matters to buyers. The companion guide compares [vendors and questions to ask them](ARCHITECTURE-GUIDE.md#10-vendor-landscape).
+
 ---
 
 ## 3. Method
 
 ### 3.1 Source synthesis
 
-The architecture draws on four groups of sources: the survey [1], 3GPP specifications and work plan data, one ETSI group report [11] and two O-RAN research preprints [9], [10]. This was a purposive selection, not a systematic review.
+The architecture draws on four groups of sources: the survey [1], 3GPP specifications and work plan data, one ETSI group report [11] and two O-RAN research preprints [9], [10]. Vendor announcements were read for context only (Section 2.1). This was a purposive selection, not a systematic review.
 
 To check the link between the two topics in 3GPP, we searched five Release 20 sensing documents for AI/ML terms: TR 38.765, RP-261901, RP-253246, TS 22.137 and SP-260297. None contained a mention. The accompanying [research summary](AI-ML-Sensing-for-5G-6G-RAN.md#13-official-3gpp-work-items-and-mapping) lists the work items and their status.
 
@@ -404,6 +417,7 @@ The agent is not perfect. In one of the 10 runs it retrained a healthy model aft
 - **Small learned model.** Logistic regression with two inputs does not represent deep networks.
 - **Architecture only partly implemented.** The life cycle and a mock service run in simulation. The radio interfaces, the RIC and the core network functions were not deployed, and parts of the design rely on preprints that may change.
 - **Known faults.** The agent was tested on faults we chose, and it relies on idle periods that a busy channel may not offer.
+- **Vendor claims.** Section 2.1 relies on announcements that we could not verify.
 - **Moving standards.** Statements about 3GPP reflect documents available in December 2026.
 
 ---
@@ -458,6 +472,12 @@ An AI assistant (Claude, Anthropic) was used to gather sources, write and run th
 10. E. Baena et al., "Toward Native ISAC Support in O-RAN Architectures for 6G," preprint, 2026. [arXiv:2603.03607](https://arxiv.org/abs/2603.03607)
 11. ETSI, "GR ISC 004 V1.1.1," Industry Specification Group ISAC, Feb. 2026. [ETSI deliverables](https://www.etsi.org/deliver/etsi_gr/ISC/001_099/004/)
 12. D. Sculley et al., "Hidden Technical Debt in Machine Learning Systems," *Advances in Neural Information Processing Systems*, vol. 28, 2015. [Abstract](https://papers.nips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html)
+13. Ericsson, "Ericsson Brings Drone Detection Capabilities to Mobile Networks," press release, Nov. 2026, via TelecomTV. [Link](https://www.telecomtv.com/content/5g/ericsson-brings-drone-detection-capabilities-to-mobile-networks-56572/)
+14. Nokia, "Nokia Federal Solutions Awarded Department of War RAPID Contract," press release, Nov. 2026, via TelecomTV. [Link](https://www.telecomtv.com/content/5g/nokia-federal-solutions-awarded-department-of-war-rapid-contract-56684/)
+15. Samsung Electronics, "Samsung and Verizon Complete Successful ISAC Trial Over Virtualized Network at Global Sports Event," press release, Sept. 2026. [Link](https://news.samsung.com/global/samsung-and-verizon-complete-successful-isac-trial-over-virtualized-network-at-global-sports-event)
+16. ZTE, "5G-A ISAC Network Boosts Low-Altitude & Airport Safety," partner content in The Register, Nov. 2025. [Link](https://www.theregister.com/2025/11/25/zte-launches-5g-a-isac-network/)
+17. Qualcomm, "Integrated Sensing and Communication (ISAC) in 6G," web page, accessed Dec. 2026. [Link](https://www.qualcomm.com/research/6g/isac)
+18. NVIDIA, "Aerial ISAC SDK v1.1.0," documentation. [Link](https://nvidia.github.io/aerial-isac-sdk/v1.1.0/README.html)
 
 ---
 

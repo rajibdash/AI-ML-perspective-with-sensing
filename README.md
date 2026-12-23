@@ -66,6 +66,7 @@ One line of signal processing makes it visible. The [Code Guide](examples/README
 | How good is good enough? | [Quality targets](ARCHITECTURE-GUIDE.md#5-quality-targets) |
 | How do I keep the AI reliable? | [Running the AI in production](ARCHITECTURE-GUIDE.md#6-running-the-ai-in-production) and the [operations agent](mlops/README.md) |
 | What could go wrong with privacy? | [Security and privacy](ARCHITECTURE-GUIDE.md#7-security-and-privacy) |
+| Which vendors offer this, and what should I ask them? | [Vendor landscape](ARCHITECTURE-GUIDE.md#10-vendor-landscape) |
 | How do I get to real hardware? | [From lab to real radio](ARCHITECTURE-GUIDE.md#9-from-lab-to-real-radio) |
 
 ## The Research Paper
