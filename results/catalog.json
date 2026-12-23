@@ -1,0 +1,102 @@
+{
+ "author": "Rajib Dash",
+ "models": [
+  {
+   "version": "v1",
+   "inputs": [
+    "energy"
+   ],
+   "weights": [
+    1.9783901143678788,
+    0.15651607551799007
+   ],
+   "mean": [
+    0.6071638797514621
+   ],
+   "std": [
+    0.9919298899297798
+   ],
+   "threshold": 0.7576808301202111,
+   "reference_level_db": -0.0018874888472826768,
+   "trained_spread_db": 1.0,
+   "seed": 1,
+   "metrics": {
+    "false_alarm": 0.0595,
+    "false_alarm_drift_2db": 0.99225,
+    "false_alarm_drift_2db_recalibrated": 0.07425,
+    "detection_minus_6db": 0.52825,
+    "failed_gates": [
+     "detection_minus_6db"
+    ]
+   },
+   "stage": "rejected",
+   "fingerprint": "f6e26de7e9aa"
+  },
+  {
+   "version": "v2",
+   "inputs": [
+    "energy",
+    "prefix"
+   ],
+   "weights": [
+    1.1722330191754955,
+    6.488890971193552,
+    2.822953810840692
+   ],
+   "mean": [
+    0.5788162233437077,
+    0.14185995725919098
+   ],
+   "std": [
+    1.0026406334478661,
+    0.133852842288388
+   ],
+   "threshold": 0.19975000891031983,
+   "reference_level_db": -0.011264097249007319,
+   "trained_spread_db": 1.0,
+   "seed": 2,
+   "metrics": {
+    "false_alarm": 0.0515,
+    "false_alarm_drift_2db": 0.4375,
+    "false_alarm_drift_2db_recalibrated": 0.054,
+    "detection_minus_6db": 0.9985,
+    "failed_gates": []
+   },
+   "stage": "retired",
+   "fingerprint": "e1d01f5a2dce"
+  },
+  {
+   "version": "v3",
+   "inputs": [
+    "energy",
+    "prefix"
+   ],
+   "weights": [
+    0.1963417897690041,
+    6.677837663290027,
+    2.488618907472753
+   ],
+   "mean": [
+    0.6272395602504754,
+    0.14307004063278492
+   ],
+   "std": [
+    2.4200768152870107,
+    0.13302409836902815
+   ],
+   "threshold": 0.09630479469759058,
+   "reference_level_db": 0.007159703453230813,
+   "trained_spread_db": 4.0,
+   "seed": 3,
+   "metrics": {
+    "false_alarm": 0.04975,
+    "false_alarm_drift_2db": 0.066,
+    "false_alarm_drift_2db_recalibrated": 0.05125,
+    "detection_minus_6db": 0.997,
+    "failed_gates": []
+   },
+   "stage": "live",
+   "fingerprint": "732183d4d381"
+  }
+ ]
+}

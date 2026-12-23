@@ -1,0 +1,755 @@
+{
+ "author": "Rajib Dash",
+ "runs": [
+  {
+   "seed": 10,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.0465,
+     "agent_detection": 0.977,
+     "alone_false_alarm": 0.0465,
+     "alone_detection": 0.977
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.038,
+     "agent_detection": 0.984,
+     "alone_false_alarm": 0.4164999999999999,
+     "alone_detection": 0.9984999999999999
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.050625,
+     "agent_detection": 0.9621875,
+     "alone_false_alarm": 0.4971875,
+     "alone_detection": 0.9806250000000001
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.056666666666666664,
+     "agent_detection": 0.9733333333333333,
+     "alone_false_alarm": 0.49125,
+     "alone_detection": 0.9841666666666665
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 11,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.051500000000000004,
+     "agent_detection": 0.9795000000000001,
+     "alone_false_alarm": 0.051500000000000004,
+     "alone_detection": 0.9795000000000001
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.05700000000000001,
+     "agent_detection": 0.9775,
+     "alone_false_alarm": 0.41950000000000004,
+     "alone_detection": 0.9984999999999999
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.052500000000000005,
+     "agent_detection": 0.969375,
+     "alone_false_alarm": 0.490625,
+     "alone_detection": 0.9834375
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.06083333333333334,
+     "agent_detection": 0.9729166666666668,
+     "alone_false_alarm": 0.47500000000000003,
+     "alone_detection": 0.9895833333333334
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 12,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.05449999999999999,
+     "agent_detection": 0.9735000000000001,
+     "alone_false_alarm": 0.05449999999999999,
+     "alone_detection": 0.9735000000000001
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.051000000000000004,
+     "agent_detection": 0.9800000000000001,
+     "alone_false_alarm": 0.4090000000000001,
+     "alone_detection": 0.999
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.045,
+     "agent_detection": 0.9703124999999999,
+     "alone_false_alarm": 0.468125,
+     "alone_detection": 0.9840625000000001
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.049999999999999996,
+     "agent_detection": 0.9741666666666666,
+     "alone_false_alarm": 0.46166666666666667,
+     "alone_detection": 0.9887499999999999
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 13,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.053000000000000005,
+     "agent_detection": 0.9755,
+     "alone_false_alarm": 0.053000000000000005,
+     "alone_detection": 0.9755
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.0405,
+     "agent_detection": 0.975,
+     "alone_false_alarm": 0.41150000000000003,
+     "alone_detection": 0.9995
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.052500000000000005,
+     "agent_detection": 0.974375,
+     "alone_false_alarm": 0.4690625,
+     "alone_detection": 0.9853125
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.050833333333333335,
+     "agent_detection": 0.9741666666666666,
+     "alone_false_alarm": 0.48,
+     "alone_detection": 0.9824999999999999
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none"
+   ]
+  },
+  {
+   "seed": 14,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.049,
+     "agent_detection": 0.975,
+     "alone_false_alarm": 0.049,
+     "alone_detection": 0.975
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.0475,
+     "agent_detection": 0.9845,
+     "alone_false_alarm": 0.413,
+     "alone_detection": 0.9975000000000002
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.0521875,
+     "agent_detection": 0.9678125,
+     "alone_false_alarm": 0.4865625,
+     "alone_detection": 0.9825
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.06,
+     "agent_detection": 0.96875,
+     "alone_false_alarm": 0.47458333333333336,
+     "alone_detection": 0.9808333333333333
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 15,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.0425,
+     "agent_detection": 0.9804999999999999,
+     "alone_false_alarm": 0.0425,
+     "alone_detection": 0.9804999999999999
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.047,
+     "agent_detection": 0.9835,
+     "alone_false_alarm": 0.398,
+     "alone_detection": 0.999
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.0496875,
+     "agent_detection": 0.9659375,
+     "alone_false_alarm": 0.489375,
+     "alone_detection": 0.985
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.044583333333333336,
+     "agent_detection": 0.9674999999999999,
+     "alone_false_alarm": 0.48500000000000004,
+     "alone_detection": 0.9824999999999999
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "recalibrate",
+    "recalibrate",
+    "shadow test",
+    "shadow test",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 16,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.053500000000000006,
+     "agent_detection": 0.9765,
+     "alone_false_alarm": 0.053500000000000006,
+     "alone_detection": 0.9765
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.051000000000000004,
+     "agent_detection": 0.974,
+     "alone_false_alarm": 0.4055000000000001,
+     "alone_detection": 0.998
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.0565625,
+     "agent_detection": 0.971875,
+     "alone_false_alarm": 0.4965625,
+     "alone_detection": 0.9828125000000001
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.05375,
+     "agent_detection": 0.9708333333333333,
+     "alone_false_alarm": 0.5020833333333333,
+     "alone_detection": 0.985
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 17,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.05750000000000001,
+     "agent_detection": 0.977,
+     "alone_false_alarm": 0.05750000000000001,
+     "alone_detection": 0.977
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.051000000000000004,
+     "agent_detection": 0.9824999999999999,
+     "alone_false_alarm": 0.41150000000000003,
+     "alone_detection": 0.999
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.0515625,
+     "agent_detection": 0.9709375,
+     "alone_false_alarm": 0.4653125,
+     "alone_detection": 0.983125
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.057083333333333326,
+     "agent_detection": 0.9683333333333334,
+     "alone_false_alarm": 0.4908333333333333,
+     "alone_detection": 0.9824999999999999
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 18,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.054000000000000006,
+     "agent_detection": 0.9789999999999999,
+     "alone_false_alarm": 0.054000000000000006,
+     "alone_detection": 0.9789999999999999
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.043000000000000003,
+     "agent_detection": 0.97,
+     "alone_false_alarm": 0.40149999999999997,
+     "alone_detection": 0.9975000000000002
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.051250000000000004,
+     "agent_detection": 0.9684375000000001,
+     "alone_false_alarm": 0.48,
+     "alone_detection": 0.9834375
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.05333333333333334,
+     "agent_detection": 0.9725,
+     "alone_false_alarm": 0.47333333333333333,
+     "alone_detection": 0.98375
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  {
+   "seed": 19,
+   "phases": {
+    "Normal": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.058499999999999996,
+     "agent_detection": 0.9814999999999999,
+     "alone_false_alarm": 0.058499999999999996,
+     "alone_detection": 0.9814999999999999
+    },
+    "Level +2 dB": {
+     "active_cycles": 5,
+     "cycles": 5,
+     "agent_false_alarm": 0.040999999999999995,
+     "agent_detection": 0.9785,
+     "alone_false_alarm": 0.3955,
+     "alone_detection": 0.9995
+    },
+    "Unstable level": {
+     "active_cycles": 8,
+     "cycles": 8,
+     "agent_false_alarm": 0.045,
+     "agent_detection": 0.9690625,
+     "alone_false_alarm": 0.476875,
+     "alone_detection": 0.985625
+    },
+    "Interference": {
+     "active_cycles": 0,
+     "cycles": 4,
+     "agent_false_alarm": null,
+     "agent_detection": null,
+     "alone_false_alarm": 1.0,
+     "alone_detection": 1.0
+    },
+    "Recovered": {
+     "active_cycles": 6,
+     "cycles": 6,
+     "agent_false_alarm": 0.05333333333333334,
+     "agent_detection": 0.9679166666666665,
+     "alone_false_alarm": 0.48291666666666666,
+     "alone_detection": 0.9808333333333333
+    }
+   },
+   "actions": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "recalibrate",
+    "none",
+    "none",
+    "none",
+    "none",
+    "fall back",
+    "retrain",
+    "shadow test",
+    "shadow test",
+    "shadow test",
+    "none",
+    "none",
+    "none",
+    "suspend",
+    "suspend",
+    "suspend",
+    "suspend",
+    "resume",
+    "return to model",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  }
+ ]
+}

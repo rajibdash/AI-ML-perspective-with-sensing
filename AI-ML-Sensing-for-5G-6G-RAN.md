@@ -1,5 +1,7 @@
 <h1 align="center" id="aiml-support-for-radio-sensing-in-5g6g-ran">AI/ML Support for Radio Sensing in 5G/6G RAN</h1>
 
+<p align="center"><b>Author of this summary:</b> Rajib Dash<br>The IEEE paper it summarizes is by V. Shatov et al.</p>
+
 <p align="center">
   <a href="https://doi.org/10.1109/COMST.2026.3668458"><img src="https://img.shields.io/badge/Paper-IEEE%20COMST%202026-00629B?style=flat-square&amp;logo=ieee&amp;logoColor=white" alt="Paper: IEEE COMST 2026"></a>
   <a href="#1-key-messages"><img src="https://img.shields.io/badge/Focus-5G%2F6G%20RAN-6A1B9A?style=flat-square" alt="Focus: 5G/6G RAN"></a>
@@ -17,6 +19,8 @@
 - Section 10 and anything marked **(Interpretation)** are not from the paper. They are suggestions built on it.
 - Performance figures are the ones the paper reports from the cited works. They come from different setups and are not directly comparable.
 - Diagrams are simplified redrawings or original overviews, not copies of the paper's figures. Section 14.6 lists where each figure is covered.
+
+> **Designing or building a system?** Start with the [Architecture Guide](ARCHITECTURE-GUIDE.md): reference architecture, service contract, design decisions and runnable labs. This file holds the research behind it.
 
 ## Contents
 

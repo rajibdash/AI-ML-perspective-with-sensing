@@ -1,0 +1,679 @@
+{
+ "author": "Rajib Dash",
+ "log": [
+  {
+   "cycle": 1,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 0.0,
+   "observation": {
+    "valid": true,
+    "level_db": -0.06600526849911342,
+    "spread_db": 1.0473450185965918,
+    "live_false_alarm": 0.05,
+    "recalibrated_false_alarm": 0.055,
+    "classical_false_alarm": 0.05
+   }
+  },
+  {
+   "cycle": 2,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 0.0,
+   "observation": {
+    "valid": true,
+    "level_db": -0.052547475936058026,
+    "spread_db": 1.009481804911733,
+    "live_false_alarm": 0.06,
+    "recalibrated_false_alarm": 0.07,
+    "classical_false_alarm": 0.07
+   }
+  },
+  {
+   "cycle": 3,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 0.0,
+   "observation": {
+    "valid": true,
+    "level_db": -0.030515844125906834,
+    "spread_db": 1.0143158275064386,
+    "live_false_alarm": 0.095,
+    "recalibrated_false_alarm": 0.095,
+    "classical_false_alarm": 0.085
+   }
+  },
+  {
+   "cycle": 4,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 0.0,
+   "observation": {
+    "valid": true,
+    "level_db": 0.01077144776034848,
+    "spread_db": 1.0240247631681154,
+    "live_false_alarm": 0.04,
+    "recalibrated_false_alarm": 0.04,
+    "classical_false_alarm": 0.045
+   }
+  },
+  {
+   "cycle": 5,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 0.0,
+   "observation": {
+    "valid": true,
+    "level_db": 0.07488365874897314,
+    "spread_db": 0.9798975502708314,
+    "live_false_alarm": 0.04,
+    "recalibrated_false_alarm": 0.04,
+    "classical_false_alarm": 0.045
+   }
+  },
+  {
+   "cycle": 6,
+   "action": "recalibrate",
+   "reason": "the level moved by +1.9 dB",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9338149866169936,
+    "spread_db": 1.0250656388435693,
+    "live_false_alarm": 0.37,
+    "recalibrated_false_alarm": 0.035,
+    "classical_false_alarm": 0.02
+   }
+  },
+  {
+   "cycle": 7,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.023025847946874,
+    "spread_db": 1.0087056454220984,
+    "live_false_alarm": 0.04,
+    "recalibrated_false_alarm": 0.035,
+    "classical_false_alarm": 0.035
+   }
+  },
+  {
+   "cycle": 8,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.0236937300899456,
+    "spread_db": 1.061528264914231,
+    "live_false_alarm": 0.045,
+    "recalibrated_false_alarm": 0.04,
+    "classical_false_alarm": 0.03
+   }
+  },
+  {
+   "cycle": 9,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9688472866388846,
+    "spread_db": 1.1007521681898178,
+    "live_false_alarm": 0.06,
+    "recalibrated_false_alarm": 0.055,
+    "classical_false_alarm": 0.04
+   }
+  },
+  {
+   "cycle": 10,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9358641668555003,
+    "spread_db": 1.019210303648023,
+    "live_false_alarm": 0.055,
+    "recalibrated_false_alarm": 0.055,
+    "classical_false_alarm": 0.065
+   }
+  },
+  {
+   "cycle": 11,
+   "action": "fall back",
+   "reason": "the live model has 26% false alarms",
+   "detail": "",
+   "mode": "classical",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9787442646963023,
+    "spread_db": 3.993972008883704,
+    "live_false_alarm": 0.26,
+    "recalibrated_false_alarm": 0.25,
+    "classical_false_alarm": 0.05
+   }
+  },
+  {
+   "cycle": 12,
+   "action": "retrain",
+   "reason": "the level now varies by \u00b13.9 dB",
+   "detail": "v3 trained for \u00b14 dB and validated, now in shadow mode",
+   "mode": "classical",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.3407235859133424,
+    "spread_db": 3.948072201797717,
+    "live_false_alarm": 0.315,
+    "recalibrated_false_alarm": 0.27,
+    "classical_false_alarm": 0.075
+   }
+  },
+  {
+   "cycle": 13,
+   "action": "shadow test",
+   "reason": "a new model is being compared",
+   "detail": "v3: 4% false alarms, 99% agreement",
+   "mode": "classical",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.8678494815179396,
+    "spread_db": 4.0957308614273495,
+    "live_false_alarm": 0.215,
+    "recalibrated_false_alarm": 0.22,
+    "classical_false_alarm": 0.06
+   }
+  },
+  {
+   "cycle": 14,
+   "action": "shadow test",
+   "reason": "a new model is being compared",
+   "detail": "v3: 7% false alarms, 99% agreement",
+   "mode": "classical",
+   "model": "v2",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.866470462809267,
+    "spread_db": 3.765882187404143,
+    "live_false_alarm": 0.2,
+    "recalibrated_false_alarm": 0.205,
+    "classical_false_alarm": 0.065
+   }
+  },
+  {
+   "cycle": 15,
+   "action": "shadow test",
+   "reason": "a new model is being compared",
+   "detail": "v3: 5% false alarms, 98% agreement, promoted to live",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.1139250777067975,
+    "spread_db": 3.8331077386610706,
+    "live_false_alarm": 0.23,
+    "recalibrated_false_alarm": 0.21,
+    "classical_false_alarm": 0.045
+   }
+  },
+  {
+   "cycle": 16,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.820190075456499,
+    "spread_db": 3.90269604979065,
+    "live_false_alarm": 0.03,
+    "recalibrated_false_alarm": 0.03,
+    "classical_false_alarm": 0.03
+   }
+  },
+  {
+   "cycle": 17,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9733390519698566,
+    "spread_db": 3.8544667752492168,
+    "live_false_alarm": 0.055,
+    "recalibrated_false_alarm": 0.055,
+    "classical_false_alarm": 0.045
+   }
+  },
+  {
+   "cycle": 18,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.060200562528987,
+    "spread_db": 3.901412747730207,
+    "live_false_alarm": 0.045,
+    "recalibrated_false_alarm": 0.045,
+    "classical_false_alarm": 0.035
+   }
+  },
+  {
+   "cycle": 19,
+   "action": "suspend",
+   "reason": "even the classical detector has 100% false alarms",
+   "detail": "",
+   "mode": "suspended",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 5.139373491696091,
+    "spread_db": 4.304760787787984,
+    "live_false_alarm": 1.0,
+    "recalibrated_false_alarm": 1.0,
+    "classical_false_alarm": 1.0
+   }
+  },
+  {
+   "cycle": 20,
+   "action": "suspend",
+   "reason": "even the classical detector has 100% false alarms",
+   "detail": "",
+   "mode": "suspended",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 5.127092386197842,
+    "spread_db": 4.013773627022037,
+    "live_false_alarm": 1.0,
+    "recalibrated_false_alarm": 1.0,
+    "classical_false_alarm": 1.0
+   }
+  },
+  {
+   "cycle": 21,
+   "action": "suspend",
+   "reason": "even the classical detector has 100% false alarms",
+   "detail": "",
+   "mode": "suspended",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 5.067643348036295,
+    "spread_db": 4.127931251090736,
+    "live_false_alarm": 1.0,
+    "recalibrated_false_alarm": 1.0,
+    "classical_false_alarm": 1.0
+   }
+  },
+  {
+   "cycle": 22,
+   "action": "suspend",
+   "reason": "even the classical detector has 100% false alarms",
+   "detail": "",
+   "mode": "suspended",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 4.91552949529105,
+    "spread_db": 3.9572534427234034,
+    "live_false_alarm": 1.0,
+    "recalibrated_false_alarm": 1.0,
+    "classical_false_alarm": 1.0
+   }
+  },
+  {
+   "cycle": 23,
+   "action": "resume",
+   "reason": "the classical detector is reliable again",
+   "detail": "",
+   "mode": "classical",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.888543820076077,
+    "spread_db": 3.7432309847299474,
+    "live_false_alarm": 0.05,
+    "recalibrated_false_alarm": 0.05,
+    "classical_false_alarm": 0.05
+   }
+  },
+  {
+   "cycle": 24,
+   "action": "return to model",
+   "reason": "the live model is reliable again",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.053875985004763,
+    "spread_db": 3.8364996830026787,
+    "live_false_alarm": 0.055,
+    "recalibrated_false_alarm": 0.055,
+    "classical_false_alarm": 0.055
+   }
+  },
+  {
+   "cycle": 25,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9440402661312612,
+    "spread_db": 3.9601130375190725,
+    "live_false_alarm": 0.07,
+    "recalibrated_false_alarm": 0.07,
+    "classical_false_alarm": 0.07
+   }
+  },
+  {
+   "cycle": 26,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.968585642898155,
+    "spread_db": 3.844650485087447,
+    "live_false_alarm": 0.045,
+    "recalibrated_false_alarm": 0.045,
+    "classical_false_alarm": 0.04
+   }
+  },
+  {
+   "cycle": 27,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 2.0848057161346945,
+    "spread_db": 3.7136604699451214,
+    "live_false_alarm": 0.035,
+    "recalibrated_false_alarm": 0.035,
+    "classical_false_alarm": 0.025
+   }
+  },
+  {
+   "cycle": 28,
+   "action": "none",
+   "reason": "healthy",
+   "detail": "",
+   "mode": "learned",
+   "model": "v3",
+   "offset_db": 1.95,
+   "observation": {
+    "valid": true,
+    "level_db": 1.9413398019180432,
+    "spread_db": 4.054040580745865,
+    "live_false_alarm": 0.07,
+    "recalibrated_false_alarm": 0.07,
+    "classical_false_alarm": 0.06
+   }
+  }
+ ],
+ "scores": [
+  {
+   "phase": "Normal",
+   "alone_false_alarm": 0.055,
+   "alone_detection": 0.985,
+   "agent_false_alarm": 0.055,
+   "agent_detection": 0.985
+  },
+  {
+   "phase": "Normal",
+   "alone_false_alarm": 0.0625,
+   "alone_detection": 0.9675,
+   "agent_false_alarm": 0.0625,
+   "agent_detection": 0.9675
+  },
+  {
+   "phase": "Normal",
+   "alone_false_alarm": 0.07,
+   "alone_detection": 0.965,
+   "agent_false_alarm": 0.07,
+   "agent_detection": 0.965
+  },
+  {
+   "phase": "Normal",
+   "alone_false_alarm": 0.055,
+   "alone_detection": 0.96,
+   "agent_false_alarm": 0.055,
+   "agent_detection": 0.96
+  },
+  {
+   "phase": "Normal",
+   "alone_false_alarm": 0.035,
+   "alone_detection": 0.9675,
+   "agent_false_alarm": 0.035,
+   "agent_detection": 0.9675
+  },
+  {
+   "phase": "Level +2 dB",
+   "alone_false_alarm": 0.42,
+   "alone_detection": 0.9975,
+   "agent_false_alarm": 0.045,
+   "agent_detection": 0.9825
+  },
+  {
+   "phase": "Level +2 dB",
+   "alone_false_alarm": 0.3825,
+   "alone_detection": 1.0,
+   "agent_false_alarm": 0.055,
+   "agent_detection": 0.9625
+  },
+  {
+   "phase": "Level +2 dB",
+   "alone_false_alarm": 0.4175,
+   "alone_detection": 0.9975,
+   "agent_false_alarm": 0.07,
+   "agent_detection": 0.9875
+  },
+  {
+   "phase": "Level +2 dB",
+   "alone_false_alarm": 0.4625,
+   "alone_detection": 1.0,
+   "agent_false_alarm": 0.05,
+   "agent_detection": 0.9875
+  },
+  {
+   "phase": "Level +2 dB",
+   "alone_false_alarm": 0.42,
+   "alone_detection": 1.0,
+   "agent_false_alarm": 0.0625,
+   "agent_detection": 0.97
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.4925,
+   "alone_detection": 0.9825,
+   "agent_false_alarm": 0.045,
+   "agent_detection": 0.98
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.445,
+   "alone_detection": 0.99,
+   "agent_false_alarm": 0.0325,
+   "agent_detection": 0.97
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.46,
+   "alone_detection": 0.985,
+   "agent_false_alarm": 0.045,
+   "agent_detection": 0.98
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.4375,
+   "alone_detection": 0.975,
+   "agent_false_alarm": 0.0425,
+   "agent_detection": 0.98
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.455,
+   "alone_detection": 0.985,
+   "agent_false_alarm": 0.055,
+   "agent_detection": 0.9675
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.4675,
+   "alone_detection": 0.9725,
+   "agent_false_alarm": 0.0475,
+   "agent_detection": 0.95
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.5025,
+   "alone_detection": 0.9825,
+   "agent_false_alarm": 0.0525,
+   "agent_detection": 0.965
+  },
+  {
+   "phase": "Unstable level",
+   "alone_false_alarm": 0.4825,
+   "alone_detection": 0.9875,
+   "agent_false_alarm": 0.0675,
+   "agent_detection": 0.97
+  },
+  {
+   "phase": "Interference",
+   "alone_false_alarm": 1.0,
+   "alone_detection": 1.0,
+   "agent_false_alarm": null,
+   "agent_detection": null
+  },
+  {
+   "phase": "Interference",
+   "alone_false_alarm": 1.0,
+   "alone_detection": 1.0,
+   "agent_false_alarm": null,
+   "agent_detection": null
+  },
+  {
+   "phase": "Interference",
+   "alone_false_alarm": 1.0,
+   "alone_detection": 1.0,
+   "agent_false_alarm": null,
+   "agent_detection": null
+  },
+  {
+   "phase": "Interference",
+   "alone_false_alarm": 1.0,
+   "alone_detection": 1.0,
+   "agent_false_alarm": null,
+   "agent_detection": null
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.5,
+   "alone_detection": 0.995,
+   "agent_false_alarm": 0.0575,
+   "agent_detection": 0.98
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.465,
+   "alone_detection": 0.99,
+   "agent_false_alarm": 0.035,
+   "agent_detection": 0.975
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.505,
+   "alone_detection": 0.99,
+   "agent_false_alarm": 0.045,
+   "agent_detection": 0.9725
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.505,
+   "alone_detection": 0.9975,
+   "agent_false_alarm": 0.0575,
+   "agent_detection": 0.975
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.4875,
+   "alone_detection": 0.97,
+   "agent_false_alarm": 0.07,
+   "agent_detection": 0.9525
+  },
+  {
+   "phase": "Recovered",
+   "alone_false_alarm": 0.495,
+   "alone_detection": 0.975,
+   "agent_false_alarm": 0.075,
+   "agent_detection": 0.96
+  }
+ ]
+}
