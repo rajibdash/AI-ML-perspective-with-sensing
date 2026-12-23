@@ -26,7 +26,9 @@ mapped to official 3GPP work items.
 
 V. Shatov et al., "Integrated Radio Sensing Capabilities for 6G Networks:
 AI/ML Perspective," IEEE Communications Surveys & Tutorials, vol. 28,
-pp. 5081–5120, 2026. https://doi.org/10.1109/COMST.2026.3668458
+pp. 5081–5120, 2026. [doi.org/10.1109/COMST.2026.3668458](https://doi.org/10.1109/COMST.2026.3668458)
+
+The paper's PDF is not included in this repository; use the DOI link to access it.
 
 ## License
 

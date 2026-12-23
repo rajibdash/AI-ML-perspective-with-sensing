@@ -1,6 +1,6 @@
 # AI/ML Support for Radio Sensing in 5G/6G RAN
 
-**Source:** V. Shatov, S. Schieler, C. Muth et al., "Integrated Radio Sensing Capabilities for 6G Networks: AI/ML Perspective," *IEEE Communications Surveys & Tutorials*, vol. 28, pp. 5081–5120, 2026. DOI: [10.1109/COMST.2026.3668458](http://dx.doi.org/10.1109/COMST.2026.3668458). PDF in this repo: `AI:ML Perspective Of Sensing for Radios.pdf`.
+**Source:** V. Shatov, S. Schieler, C. Muth et al., "Integrated Radio Sensing Capabilities for 6G Networks: AI/ML Perspective," *IEEE Communications Surveys & Tutorials*, vol. 28, pp. 5081–5120, 2026. DOI: [10.1109/COMST.2026.3668458](https://doi.org/10.1109/COMST.2026.3668458). The PDF is not included in this repo; use the DOI link.
 
 **How to read this file**
 
@@ -544,7 +544,7 @@ The PDF contains no section marked proprietary or confidential. These are the ow
 > © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, or reuse of any copyrighted component of this work in other works.
 
 - **Required citation:** cite the original published paper (see the top of this file).
-- **Copy in this repo:** downloaded from <https://research.chalmers.se>, 2026-12-23 09:05 UTC.
+- **Copy used for this summary:** downloaded from <https://research.chalmers.se>, 2026-12-23 09:05 UTC.
 
 ### 12.2 Authors and affiliations
 
