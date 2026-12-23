@@ -21,6 +21,9 @@
 <h2 align="center" id="contents">Contents</h2>
 
 - [Purpose and workflow of this repository](#purpose-and-workflow-of-this-repository)
+  - [Vision](#vision)
+  - [Objectives](#objectives)
+  - [Workflow](#workflow)
 - [Work items: covered and not covered](#work-items-covered-and-not-covered)
 
 1. [Key messages](#1-key-messages)
@@ -45,12 +48,23 @@
 
 **Purpose:** turn a long research survey into a clear starting point for deciding how AI/ML can support radio sensing in the 5G/6G RAN.
 
-**Objectives:**
+<h3 align="center" id="vision">Vision</h3>
 
-1. List the sensing functions that AI/ML supports, with methods, evidence and limits.
-2. Show what the paper covers and what it leaves open.
-3. Connect the research to official 3GPP work items and targets.
-4. Suggest practical next actions.
+A 5G/6G radio network that senses its surroundings as well as it communicates:
+it knows what is physically there and who is transmitting, and uses AI/ML to
+turn that awareness into better beams, spectrum use and security.
+
+This repository supports that vision by linking research, standards and
+practical next steps in one place.
+
+<h3 align="center" id="objectives">Objectives</h3>
+
+1. **Explain what AI/ML can do for sensing.** Describe 20 sensing functions with their methods, reported results and limits, so readers can judge which ones suit their network.
+2. **Show the gaps.** Separate what the paper covers from what it leaves open, such as O-RAN integration and model life cycle management, so nothing is assumed to be solved.
+3. **Connect research to standards.** Map each function to official 3GPP work items, their status and their sensing targets, so design choices can follow the standard where one exists.
+4. **Support a decision.** Suggest priorities and steps for choosing, building and testing a first use case.
+
+<h3 align="center" id="workflow">Workflow</h3>
 
 **From source to decision:**
 
