@@ -18,7 +18,7 @@
 - Performance figures are the ones the paper reports from the cited works. They come from different setups and are not directly comparable.
 - Diagrams are simplified redrawings or original overviews, not copies of the paper's figures. Section 14.6 lists where each figure is covered.
 
-<h2 align="center" id="contents">Contents</h2>
+## Contents
 
 - [Purpose and workflow of this repository](#purpose-and-workflow-of-this-repository)
   - [Vision](#vision)
@@ -44,11 +44,11 @@
 
 ---
 
-<h2 align="center" id="purpose-and-workflow-of-this-repository">Purpose and workflow of this repository</h2>
+## Purpose and workflow of this repository
 
 **Purpose:** turn a long research survey into a clear starting point for deciding how AI/ML can support radio sensing in the 5G/6G RAN.
 
-<h3 align="center" id="vision">Vision</h3>
+### Vision
 
 A 5G/6G radio network that senses its surroundings as well as it communicates:
 it knows what is physically there and who is transmitting, and uses AI/ML to
@@ -57,14 +57,14 @@ turn that awareness into better beams, spectrum use and security.
 This repository supports that vision by linking research, standards and
 practical next steps in one place.
 
-<h3 align="center" id="objectives">Objectives</h3>
+### Objectives
 
 1. **Explain what AI/ML can do for sensing.** Describe 20 sensing functions with their methods, reported results and limits, so readers can judge which ones suit their network.
 2. **Show the gaps.** Separate what the paper covers from what it leaves open, such as O-RAN integration and model life cycle management, so nothing is assumed to be solved.
 3. **Connect research to standards.** Map each function to official 3GPP work items, their status and their sensing targets, so design choices can follow the standard where one exists.
 4. **Support a decision.** Suggest priorities and steps for choosing, building and testing a first use case.
 
-<h3 align="center" id="workflow">Workflow</h3>
+### Workflow
 
 **From source to decision:**
 
@@ -96,7 +96,7 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="work-items-covered-and-not-covered">Work items: covered and not covered</h2>
+## Work items: covered and not covered
 
 The paper never uses the terms "work item" or "study item" and gives no 3GPP work item codes. Here, **"work item" means a RAN-relevant topic**. For official 3GPP work items and their codes, see [section 13](#13-official-3gpp-work-items-and-mapping). The status shows how far the PDF covers it, based on a read of the text and a keyword search of the body.
 
@@ -104,7 +104,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 - 🟡 **Partly covered:** mentioned or listed, but with little AI/ML detail.
 - ❌ **Not covered:** not discussed in the body of the paper.
 
-<h3 align="center" id="-covered">✅ Covered</h3>
+### ✅ Covered
 
 | Work item | Paper | Details here |
 |---|---|---|
@@ -127,7 +127,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 | Adversarial robustness | §V-B3 | 7.3 |
 | Foundation models for radio sensing | §V-B4 | 7.4 |
 
-<h3 align="center" id="-partly-covered">🟡 Partly covered</h3>
+### 🟡 Partly covered
 
 | Work item | What the paper says | What is missing |
 |---|---|---|
@@ -141,7 +141,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 | Privacy | Data and physical privacy, FL | Regulation and consent; detailed methods are left to [248], [249] |
 | Synchronization and latency | Named as key challenges | Numeric budgets or a complete solution |
 
-<h3 align="center" id="-not-covered">❌ Not covered</h3>
+### ❌ Not covered
 
 | Work item | Why it matters for RAN **(Interpretation)** |
 |---|---|
@@ -157,7 +157,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 
 **What this means for next steps (Interpretation):** the paper is a strong basis for choosing algorithms, data and metrics. It is not enough for RAN integration. Fill the ❌ items from 3GPP and O-RAN specifications; [section 13](#13-official-3gpp-work-items-and-mapping) lists the 3GPP items that address them. The paper itself cites 3GPP TR 22.837 (ISAC feasibility study) [20], TR 37.817 (data collection) [10] and TR 38.901 (channel model) [61].
 
-<h3 align="center" id="paper-content-left-out-of-this-file">Paper content left out of this file</h3>
+### Paper content left out of this file
 
 - Step-by-step derivations. The key equations are in section 14.4.
 - Measured plots and result curves (Figs. 6, 8, 9, 15 and 18), which are described in words only.
@@ -166,7 +166,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 
 ---
 
-<h2 align="center" id="1-key-messages">1. Key messages</h2>
+## 1. Key messages
 
 1. **Radio sensing answers two questions.** "What is physically there?" (object sensing, using a transmitted signal) and "Who is transmitting, and from where?" (spectrum and emitter sensing, which is passive). The paper argues that 6G needs both.
 2. **AI/ML helps most where models break down:** hardware impairments, clutter, non-line-of-sight, unknown signals, and optimization problems too complex to solve classically.
@@ -176,7 +176,7 @@ The paper never uses the terms "work item" or "study item" and gives no 3GPP wor
 
 ---
 
-<h2 align="center" id="2-master-list-of-aiml-supported-sensing-functions">2. Master list of AI/ML-supported sensing functions</h2>
+## 2. Master list of AI/ML-supported sensing functions
 
 The "RAN use" column combines applications the paper names in Fig. 1 and the text.
 
@@ -199,7 +199,7 @@ flowchart LR
     E --> E3["Emitter localization"]
 ```
 
-<h3 align="center" id="a-object-sensing">A. Object sensing</h3>
+### A. Object sensing
 
 | # | Function | What AI/ML does | Typical ML methods | RAN use | Paper |
 |---|---|---|---|---|---|
@@ -215,7 +215,7 @@ flowchart LR
 | A10 | Environmental sensing | Estimates weather, rain fade, materials | NN, CNN | Digital twin, link prediction | §III-F |
 | A11 | Distributed sensing | Fuses nodes, bands and sensor types | Multimodal fusion | Multi-node coverage | §III-G |
 
-<h3 align="center" id="b-spectrum-and-emitter-sensing">B. Spectrum and emitter sensing</h3>
+### B. Spectrum and emitter sensing
 
 | # | Function | What AI/ML does | Typical ML methods | RAN use | Paper |
 |---|---|---|---|---|---|
@@ -231,9 +231,9 @@ flowchart LR
 
 ---
 
-<h2 align="center" id="3-why-aiml-and-which-method-for-what">3. Why AI/ML, and which method for what</h2>
+## 3. Why AI/ML, and which method for what
 
-<h3 align="center" id="31-where-classical-methods-fall-short-i-a">3.1 Where classical methods fall short (§I-A)</h3>
+### 3.1 Where classical methods fall short (§I-A)
 
 | Classical limitation | What ML offers |
 |---|---|
@@ -242,7 +242,7 @@ flowchart LR
 | Static rules in changing environments | Can adapt or be retrained online |
 | No reliable explicit model (e.g., anomalies) | Learns patterns from data |
 
-<h3 align="center" id="32-learning-paradigms">3.2 Learning paradigms</h3>
+### 3.2 Learning paradigms
 
 | Paradigm | Data needed | Sensing use in the paper |
 |---|---|---|
@@ -252,7 +252,7 @@ flowchart LR
 | Federated learning (FL) | Local data; only model parameters are shared | Privacy-preserving distributed sensing |
 | Multi-task learning (MTL) | Labels per task when supervised | Joint classification and localization |
 
-<h3 align="center" id="33-architectures">3.3 Architectures</h3>
+### 3.3 Architectures
 
 | Architecture | Best suited to |
 |---|---|
@@ -264,7 +264,7 @@ flowchart LR
 | GAN | Generating extra training data; attack detection |
 | Spiking NN | Energy-efficient sensing on neuromorphic hardware |
 
-<h3 align="center" id="34-input-data-richness-versus-cost">3.4 Input data: richness versus cost</h3>
+### 3.4 Input data: richness versus cost
 
 | Input | Advantage | Drawback |
 |---|---|---|
@@ -275,7 +275,7 @@ flowchart LR
 | Statistical features (moments, cumulants) | Lightweight; robust at low SNR | Limited when signals look alike |
 | RSS | Simple, low-cost sensors | Discards much of the signal information |
 
-<h3 align="center" id="35-reducing-complexity-ii-d">3.5 Reducing complexity (§II-D)</h3>
+### 3.5 Reducing complexity (§II-D)
 
 - **Model-based learning (MBL):** makes selected parameters of a classical algorithm trainable.
 - **Deep unfolding:** turns each iteration of an iterative algorithm into a trainable layer.
@@ -284,7 +284,7 @@ flowchart LR
 
 ---
 
-<h2 align="center" id="4-object-sensing-radar-like-isac">4. Object sensing (radar-like ISAC)</h2>
+## 4. Object sensing (radar-like ISAC)
 
 **Setup** (based on Fig. 3). One transmission serves the user and senses the target at the same time:
 
@@ -309,7 +309,7 @@ flowchart LR
     H --> E
 ```
 
-<h3 align="center" id="a1-communicationsensing-trade-off">A1. Communication–sensing trade-off</h3>
+### A1. Communication–sensing trade-off
 
 - **Problem:** there are two trade-offs.
   - *Deterministic (waveform):* communication prefers random, higher-order QAM. Sensing prefers equal-power symbols such as QPSK.
@@ -335,7 +335,7 @@ flowchart LR
     S --> S2["Constellation close<br/>to 16-PSK"]
 ```
 
-<h3 align="center" id="a2-target-detection">A2. Target detection</h3>
+### A2. Target detection
 
 - **Classical:** Neyman-Pearson detector, CFAR.
 - **Limits:** needs a noise estimate; struggles with clutter, ghost targets, extended targets and closely spaced targets.
@@ -358,7 +358,7 @@ flowchart LR
     E --> E1["Continuous values,<br/>but the number of targets<br/>must also be found"]
 ```
 
-<h3 align="center" id="a3-angle-of-arrival-aoa-estimation">A3. Angle-of-arrival (AoA) estimation</h3>
+### A3. Angle-of-arrival (AoA) estimation
 
 - **Classical:** maximum likelihood (MLE), subspace methods (MUSIC, ESPRIT), compressive sensing.
 - **Limits:** performance drops when hardware impairments break the array model.
@@ -380,7 +380,7 @@ Issues each work addresses (Table III):
 
 **Takeaway:** the two works that cover every listed issue are both model-based learning.
 
-<h3 align="center" id="a4a6-range-doppler-and-joint-estimation">A4–A6. Range, Doppler and joint estimation</h3>
+### A4–A6. Range, Doppler and joint estimation
 
 | Function | AI/ML approach | Reported result |
 |---|---|---|
@@ -391,26 +391,26 @@ Issues each work addresses (Table III):
 | 4D joint (delay, Doppler, azimuth, elevation) | CNN combined with MLE [124] | High accuracy with significant runtime advantage |
 | Angle-range-Doppler | DL on mmWave radar [122]; ML against clutter and jamming [123] | Better accuracy and resilience |
 
-<h3 align="center" id="a7-tracking">A7. Tracking</h3>
+### A7. Tracking
 
 - **Classical:** Kalman and particle filters, multi-object trackers.
 - **Limits:** data association is super-exponential in time steps; filters degrade if the motion model is wrong.
 - **AI/ML approach:** LSTM for predictive beamforming [129], [130]; transformers for multi-target trajectories [132], [133]; NN-augmented Kalman filter [137]–[139] and particle filter [140].
 
-<h3 align="center" id="a8a9-target-gesture-and-posture-classification">A8–A9. Target, gesture and posture classification</h3>
+### A8–A9. Target, gesture and posture classification
 
 - Radar target classification has been shown with three [117], four [118] and six [119] classes.
 - Radar is robust to lighting and needs no wearable sensor.
 - Practical demonstrations: gesture recognition with mmWave access points [146] and posture classification with 4D imaging radar [147].
 
-<h3 align="center" id="a10-environmental-sensing">A10. Environmental sensing</h3>
+### A10. Environmental sensing
 
 - Weather classification from fused radar images and wind forecasts [149].
 - Rain-fade prediction for satellite links, using a CNN on satellite radar images [150].
 - Material parameter sensing, including at THz [151], and learned reflectivity to improve digital twins through ray tracing [148].
 - **Open point:** how much geometric and material detail a digital twin needs is still unclear.
 
-<h3 align="center" id="a11-distributed-sensing">A11. Distributed sensing</h3>
+### A11. Distributed sensing
 
 - **Two problems:** share sensing data with little overhead, then fuse it across links, bands and sensor types.
 - **Approach:** preprocess at each node (detect and estimate locally), then fuse.
@@ -418,9 +418,9 @@ Issues each work addresses (Table III):
 
 ---
 
-<h2 align="center" id="5-spectrum-and-emitter-sensing">5. Spectrum and emitter sensing</h2>
+## 5. Spectrum and emitter sensing
 
-<h3 align="center" id="b1b2-spectrum-sensing">B1–B2. Spectrum sensing</h3>
+### B1–B2. Spectrum sensing
 
 - **Problem:** for each sub-band, decide H0 (free) or H1 (occupied).
 - **Classical:** energy detector, matched filter, cyclic feature detector. They work well only when channel and signal models are known.
@@ -463,7 +463,7 @@ flowchart LR
 | [176] 2024 | CNN on PSD | ✓ | Works with partial observations | Inference too slow for real-time 6G |
 | [206] 2024 | Attention-enhanced RL | ✓ | Reliable sensor scheduling, less overhead | Real-time capability unclear |
 
-<h3 align="center" id="b3b4-b6-signal-classification">B3–B4, B6. Signal classification</h3>
+### B3–B4, B6. Signal classification
 
 - **AMC** identifies modulation. **Waveform/RAT recognition** is generally harder: 4G, 5G and Wi-Fi are all OFDM-based and look similar.
 - **ISAC waveforms** closely resemble the radar and communication waveforms they derive from. The authors expect that only a relatively large DNN on raw IQ might reach acceptable accuracy.
@@ -483,19 +483,19 @@ flowchart LR
 
 **Takeaway:** check preprocessing time as well as inference time. Poorly designed multi-receiver fusion can be worse than a single receiver.
 
-<h3 align="center" id="b5-jamming-and-anomaly-detection">B5. Jamming and anomaly detection</h3>
+### B5. Jamming and anomaly detection
 
 - Autoencoder-based detection and mitigation for automated vehicles in mmWave factories [198].
 - Unsupervised detection that compares the expected radio map with distributed RSS measurements; it also gives a rough location [15].
 - **Requirement:** real-time operation and adaptation to new attack types.
 
-<h3 align="center" id="b7-transmitter-positioning">B7. Transmitter positioning</h3>
+### B7. Transmitter positioning
 
 - **Blind (non-cooperative):** several sensing units report RSS or AoA to a central unit. RSS sensors are simpler and cheaper; AoA needs antenna arrays.
 - A relatively small fully connected NN outperformed model-based positioning with RSS [222].
 - **Coherent:** clock-synchronized units allow a richer input, the position information correlation matrix (PICM) [223].
 
-<h3 align="center" id="b8-multi-task-learning">B8. Multi-task learning</h3>
+### B8. Multi-task learning
 
 - **Dual-task DNN:** classifies the waveform and locates the transmitter from the same IQ data, at low additional compute cost [226], [227]. Adding a "noise" class would add spectrum sensing as a third task.
 - **Self-supervised clustering:** groups signals without labels, then assigns names such as 4G LTE, 5G NR, Wi-Fi or noise by hand. It beat autoencoder baselines with fewer parameters on three real-world datasets [225].
@@ -514,7 +514,7 @@ flowchart LR
     LT -.->|"training update"| SH
 ```
 
-<h3 align="center" id="b9-channel-charting">B9. Channel charting</h3>
+### B9. Channel charting
 
 - Compresses high-dimensional CSI into a low-dimensional map that preserves relative positions.
 - **Main advantage:** no absolute position labels, unlike fingerprinting. It works in both LoS and NLoS.
@@ -536,7 +536,7 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="6-combining-the-functions-in-the-network">6. Combining the functions in the network</h2>
+## 6. Combining the functions in the network
 
 The paper calls this **multi-modal multi-task learning (MM-MTL)** (§V-A).
 
@@ -599,16 +599,16 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="7-implementation">7. Implementation</h2>
+## 7. Implementation
 
-<h3 align="center" id="71-hardware-v-b1">7.1 Hardware (§V-B1)</h3>
+### 7.1 Hardware (§V-B1)
 
 - Wideband ADCs, RF amplifiers and antenna arrays able to capture several bands at once.
 - Reconfigurable antennas: dynamic metasurface antennas and holographic MIMO.
 - GPUs or TPUs for real-time inference. The alternatives are lighter models or compressed inputs, usually with some performance loss.
 - Example testbed: the Open6GHub broadband 6G MIMO testbed [12].
 
-<h3 align="center" id="72-architecture-v-b2">7.2 Architecture (§V-B2)</h3>
+### 7.2 Architecture (§V-B2)
 
 The authors recommend **distributed, collaborative sensing** for accuracy, coverage, scalability and robustness. Node options are heterogeneous IoT devices, dedicated high-performance modules (possibly co-located with base stations), or a mix.
 
@@ -640,13 +640,13 @@ flowchart TD
 - **RL** adapts in real time, but random exploration can be slow, unsafe and harm user service.
 - **Privacy has two sides.** *Data privacy* covers stored and transmitted data. *Physical privacy* covers what sensing reveals about people, and remains a risk even with on-device processing.
 
-<h3 align="center" id="73-adversarial-robustness-v-b3">7.3 Adversarial robustness (§V-B3)</h3>
+### 7.3 Adversarial robustness (§V-B3)
 
 - **Threat:** small crafted disturbances to IQ samples, range-Doppler maps or CIRs can cause misclassification, false detections or false targets.
 - **Defenses:** adversarial training, data augmentation, physical plausibility checks, and a GAN-based detector with adaptive transmission [265].
 - **Status:** early stage for wireless sensing; the authors flag it as a key research direction.
 
-<h3 align="center" id="74-foundation-models-v-b4">7.4 Foundation models (§V-B4)</h3>
+### 7.4 Foundation models (§V-B4)
 
 - Large telecom models could learn several sensing tasks in one framework.
 - Early examples: a self-supervised localization model [269], and a transformer for joint technology recognition and localization [270].
@@ -654,9 +654,9 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="8-metrics-and-datasets">8. Metrics and datasets</h2>
+## 8. Metrics and datasets
 
-<h3 align="center" id="81-metrics-ii-b">8.1 Metrics (§II-B)</h3>
+### 8.1 Metrics (§II-B)
 
 | Metric | Measures | Use for |
 |---|---|---|
@@ -666,7 +666,7 @@ flowchart TD
 | GOSPA | Detection and position error combined | Multi-target or multi-source cases |
 | Cramér-Rao bound (CRB) | Theoretical lower bound for unbiased estimators | Benchmarking; not a strict limit for ML, which is often biased |
 
-<h3 align="center" id="82-datasets-table-v">8.2 Datasets (Table V)</h3>
+### 8.2 Datasets (Table V)
 
 | Dataset | Area | Data | Source | Note |
 |---|---|---|---|---|
@@ -686,9 +686,9 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="9-open-challenges-and-standardization">9. Open challenges and standardization</h2>
+## 9. Open challenges and standardization
 
-<h3 align="center" id="91-challenges">9.1 Challenges</h3>
+### 9.1 Challenges
 
 | Challenge | Affects | Direction given in the paper |
 |---|---|---|
@@ -700,7 +700,7 @@ flowchart TD
 | Latency, synchronization, overhead | Distributed sensing | Compression, FL, load balancing |
 | Security and privacy | All | Adversarial training, FL |
 
-<h3 align="center" id="92-standardization-status-as-stated-in-the-paper-i-a">9.2 Standardization status, as stated in the paper (§I-A)</h3>
+### 9.2 Standardization status, as stated in the paper (§I-A)
 
 - **3GPP Release 18** (finalized 2024): first study of AI for the 5G air interface, plus enhanced data collection.
 - **3GPP Release 19:** continues this, focused on beam management and positioning. The paper calls it "ongoing", with completion scheduled for the end of 2025, so it is out of date here: the Release 19 AI/ML core work is now complete (see [section 13](#13-official-3gpp-work-items-and-mapping)).
@@ -709,11 +709,11 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="10-suggested-next-actions-interpretation">10. Suggested next actions (interpretation)</h2>
+## 10. Suggested next actions (interpretation)
 
 > This section is not from the paper. It is a suggested starting point, and the readiness view is a judgment based on the evidence above.
 
-<h3 align="center" id="101-suggested-priority">10.1 Suggested priority</h3>
+### 10.1 Suggested priority
 
 | Priority | Function | Why |
 |---|---|---|
@@ -724,7 +724,7 @@ flowchart TD
 | **3. Research** | Joint ISAC waveform and resource optimization (A1) | Changes the transmit side; standards dependent |
 | **3. Research** | Distributed fusion, MM-MTL, foundation models (A11, §6, §7.4) | Highest potential, with open synchronization, data and compute issues |
 
-<h3 align="center" id="102-steps">10.2 Steps</h3>
+### 10.2 Steps
 
 1. **Choose one use case** and define its RAN action, e.g., "detect a jammer, then change frequency."
 2. **Set targets:** detection and false alarm probability, position error, and an end-to-end latency budget. Section 13.5 gives the official 3GPP values for object sensing.
@@ -747,7 +747,7 @@ flowchart TD
     G --> H["Decide placement:<br/>edge or cloud"]
 ```
 
-<h3 align="center" id="103-decisions-needed-first">10.3 Decisions needed first</h3>
+### 10.3 Decisions needed first
 
 - Is the goal object sensing, spectrum sensing, or both?
 - Which bands and hardware are available (FR1, FR2, SDR)?
@@ -756,7 +756,7 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="11-glossary">11. Glossary</h2>
+## 11. Glossary
 
 | Term | Meaning |
 |---|---|
@@ -780,18 +780,18 @@ flowchart TD
 
 ---
 
-<h2 align="center" id="12-ownership-copyright-and-funding">12. Ownership, copyright and funding</h2>
+## 12. Ownership, copyright and funding
 
 The PDF contains no section marked proprietary or confidential. These are the ownership and rights details it states.
 
-<h3 align="center" id="121-copyright-notice-pdf-page-1">12.1 Copyright notice (PDF page 1)</h3>
+### 12.1 Copyright notice (PDF page 1)
 
 > © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, or reuse of any copyrighted component of this work in other works.
 
 - **Required citation:** cite the original published paper (see the top of this file).
 - **Copy used for this summary:** downloaded from <https://research.chalmers.se>, 2026-12-23 09:05 UTC.
 
-<h3 align="center" id="122-authors-and-affiliations">12.2 Authors and affiliations</h3>
+### 12.2 Authors and affiliations
 
 | Authors | Affiliation |
 |---|---|
@@ -802,7 +802,7 @@ The PDF contains no section marked proprietary or confidential. These are the ow
 | Ivo Bizon, Gerhard Fettweis | Vodafone Chair Mobile Communications Systems, Technische Universität Dresden, Germany |
 | Florian Euchner, Stephan ten Brink | Institute of Telecommunications, University of Stuttgart, Germany |
 
-<h3 align="center" id="123-funding">12.3 Funding</h3>
+### 12.3 Funding
 
 | Funder | Project | Grant agreement |
 |---|---|---|
@@ -812,14 +812,14 @@ The PDF contains no section marked proprietary or confidential. These are the ow
 
 The work of Shatov and Franchi also contributes to the 6G-Valley innovation cluster.
 
-<h3 align="center" id="124-third-party-material-credited-in-the-paper">12.4 Third-party material credited in the paper</h3>
+### 12.4 Third-party material credited in the paper
 
 | Item | Source | Rights stated |
 |---|---|---|
 | Fig. 9 (learned materials) | [148] | CC BY 4.0 |
 | Fig. 15(a) (AMC feature histogram) | [181] | © 2016 IEEE |
 
-<h3 align="center" id="125-reuse-notes-interpretation-not-legal-advice">12.5 Reuse notes (interpretation, not legal advice)</h3>
+### 12.5 Reuse notes (interpretation, not legal advice)
 
 - This file paraphrases the paper and contains no copies of its figures. Several diagrams are simplified redrawings based on them, and tables are condensed or adapted.
 - The repo's `LICENSE` file should not be read as covering the IEEE paper.
@@ -827,13 +827,13 @@ The work of Shatov and Franchi also contributes to the 6G-Valley innovation clus
 
 ---
 
-<h2 align="center" id="13-official-3gpp-work-items-and-mapping">13. Official 3GPP work items and mapping</h2>
+## 13. Official 3GPP work items and mapping
 
 **Main source:** [3GPP Work Plan, version of 22 December 2026](https://www.3gpp.org/ftp/Information/WORK_PLAN/Work_plan_3gpp_2026_12_22.xlsx). Codes, status and percentages come from that file. Scopes come from the linked work item descriptions, except where a table says otherwise. This is an interim version: for RAN it updates completion percentages only, not new work items from the December 2026 plenary (RAN#114).
 
 **The mapping to the paper's functions is an interpretation.** 3GPP does not reference this paper.
 
-<h3 align="center" id="131-main-findings">13.1 Main findings</h3>
+### 13.1 Main findings
 
 1. **AI/ML and sensing are separate tracks in 3GPP today.** The Release 20 NR sensing study description, study report (TR 38.765) and work item description, the stage 1 requirements (TS 22.137) and the stage 2 work item description contain no mention of AI/ML.
 2. **Release 20 radio sensing is narrow:** one base station both transmits and receives, the only target type is UAVs, and there is no UE impact.
@@ -858,7 +858,7 @@ flowchart LR
     A3 -.-> G
 ```
 
-<h3 align="center" id="132-sensing-work-items">13.2 Sensing work items</h3>
+### 13.2 Sensing work items
 
 | Unique ID | Acronym | Release | Lead | Scope | Status | Document |
 |---|---|---|---|---|---|---|
@@ -875,7 +875,7 @@ flowchart LR
 
 \* Moved from Release 19 to Release 20; the Release 19 version of TS 22.137 was withdrawn in December 2026 (item 1140031).
 
-<h3 align="center" id="133-aiml-work-items-for-ran">13.3 AI/ML work items for RAN</h3>
+### 13.3 AI/ML work items for RAN
 
 | Unique ID | Acronym | Release | Lead | Scope | Status | Document |
 |---|---|---|---|---|---|---|
@@ -890,7 +890,7 @@ flowchart LR
 
 The Release 18 NG-RAN item (941010, NR_AIML_NGRAN) covered load balancing, energy saving and mobility optimization, according to [RP-260773](https://www.3gpp.org/ftp/tsg_ran/TSG_RAN/TSGR_111/Docs/RP-260773.zip).
 
-<h3 align="center" id="134-mapping-to-the-papers-functions">13.4 Mapping to the paper's functions</h3>
+### 13.4 Mapping to the paper's functions
 
 - 🟢 **Direct:** the 3GPP item addresses the same function (not necessarily with AI/ML).
 - 🟡 **Related:** the item supports or partly overlaps with the function.
@@ -931,7 +931,7 @@ The Release 18 NG-RAN item (941010, NR_AIML_NGRAN) covered load balancing, energ
 | O-RAN RIC, xApps, rApps | Not a 3GPP topic; see O-RAN ALLIANCE specifications |
 | Reconfigurable intelligent surfaces | None found; network-controlled repeaters (970079, NR_netcon_repeater) are the nearest |
 
-<h3 align="center" id="135-official-sensing-targets-ts-22137-v2000-table-62-1">13.5 Official sensing targets (TS 22.137 V20.0.0, Table 6.2-1)</h3>
+### 13.5 Official sensing targets (TS 22.137 V20.0.0, Table 6.2-1)
 
 These are 5G service requirements, condensed. Check the [original table](https://www.3gpp.org/ftp/Specs/archive/22_series/22.137/) and its notes before using them as acceptance criteria.
 
@@ -947,7 +947,7 @@ These are 5G service requirements, condensed. Check the [original table](https:/
 
 Confidence level is 95%, except category 4, which uses 99% for public safety. Velocity requirements are omitted here.
 
-<h3 align="center" id="136-what-this-means-for-aiml-design-interpretation">13.6 What this means for AI/ML design (interpretation)</h3>
+### 13.6 What this means for AI/ML design (interpretation)
 
 | 3GPP fact (TR 38.765) | Consequence |
 |---|---|
@@ -965,15 +965,15 @@ Confidence level is 95%, except category 4, which uses 99% for public safety. Ve
 
 ---
 
-<h2 align="center" id="14-additional-details-from-the-paper">14. Additional details from the paper</h2>
+## 14. Additional details from the paper
 
-<h3 align="center" id="141-why-combine-object-and-spectrum-sensing-i-a">14.1 Why combine object and spectrum sensing (§I-A)</h3>
+### 14.1 Why combine object and spectrum sensing (§I-A)
 
 - **Shared physics:** both analyze how radio waves interact with the environment.
 - **Shared hardware:** modern devices can support both with the same RF front ends, which reduces duplication.
 - **Example, smart factory:** automated vehicles use radar to avoid obstacles while spectrum sensors watch for interference. Combining them can link a moving interferer to a specific object, then trigger a frequency change, power control or maintenance.
 
-<h3 align="center" id="142-taxonomy-details-fig-1">14.2 Taxonomy details (Fig. 1)</h3>
+### 14.2 Taxonomy details (Fig. 1)
 
 | Capability | What it determines | Example applications |
 |---|---|---|
@@ -989,14 +989,14 @@ Confidence level is 95%, except category 4, which uses 99% for public safety. Ve
 | Signal classification | Waveform and modulation | Anomaly and jamming detection |
 | Emitter localization | Position of cooperative or unknown transmitters | Beamforming, action against illegitimate transmitters |
 
-<h3 align="center" id="143-how-this-paper-differs-from-earlier-surveys-table-i-i-b">14.3 How this paper differs from earlier surveys (Table I, §I-B)</h3>
+### 14.3 How this paper differs from earlier surveys (Table I, §I-B)
 
 - The authors compare their work with 19 earlier surveys and tutorials published from 2010 to 2025.
 - Those works mostly focus on one side: spectrum sensing and cognitive radio (for example [32], [33], [38], [43]), or radar-like ISAC (for example [13], [35], [40]).
 - The closest in scope is [48], a survey of ML-enhanced ISAC, which the authors describe as predominantly about radar.
 - **Claimed contribution:** to their knowledge, no earlier review treats sensing of physical objects and of the electromagnetic environment together.
 
-<h3 align="center" id="144-key-equations">14.4 Key equations</h3>
+### 14.4 Key equations
 
 The numbers in brackets are the paper's equation numbers. Notation is lightly simplified.
 
@@ -1064,7 +1064,7 @@ P_j = P_0 - 10\, \beta \log_{10}(d_j / d_0) + n_j
 L_{total} = L_{MSE} + \lambda\, L_{CrossEntropy}
 ```
 
-<h3 align="center" id="145-further-findings-by-function">14.5 Further findings by function</h3>
+### 14.5 Further findings by function
 
 **Object sensing**
 
@@ -1105,7 +1105,7 @@ L_{total} = L_{MSE} + \lambda\, L_{CrossEntropy}
 | Unsynchronized nodes | Options are FL, correcting timestamps afterwards, or algorithms that need no synchronization [227], [256] |
 | Network choice | GNNs handle changing node order and interference between nodes. Transformers exploit a history of measurements |
 
-<h3 align="center" id="146-where-each-figure-is-covered">14.6 Where each figure is covered</h3>
+### 14.6 Where each figure is covered
 
 | Figure | Content | In this file |
 |---|---|---|
@@ -1126,7 +1126,7 @@ L_{total} = L_{MSE} + \lambda\, L_{CrossEntropy}
 | 18 | Reference positions versus learned chart | 14.5 |
 | 19 | End-to-end vision | Diagram in section 6 |
 
-<h3 align="center" id="147-the-authors-outlook-iii-i-iv-f-vi">14.7 The authors' outlook (§III-I, §IV-F, §VI)</h3>
+### 14.7 The authors' outlook (§III-I, §IV-F, §VI)
 
 - **Fair comparison is hard** today, because works use different assumptions and there is no universal dataset.
 - **Multi-task learning is likely** for related passive tasks, but needs large amounts of data and GPU-accelerated platforms for real-time use.
@@ -1135,7 +1135,7 @@ L_{total} = L_{MSE} + \lambda\, L_{CrossEntropy}
 
 ---
 
-<h2 align="center" id="15-references-cited">15. References cited</h2>
+## 15. References cited
 
 These are the 129 references from the paper that this file cites, with the paper's own numbering. Titles, years and DOIs come from Crossref and OpenAlex, except the three 3GPP reports. Crossref's list runs one number behind the paper's from around [97], which is corrected here. A dash means no value was available. Years can differ slightly from the paper, because some works appear online before their issue date.
 
