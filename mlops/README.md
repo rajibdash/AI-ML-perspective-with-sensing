@@ -116,3 +116,7 @@ It is a teaching model and simplifies the 3GPP contract: areas are distance inte
 - The agent needs regular idle periods to check itself.
 - Its estimates are noisy. In one of ten runs it retrained a model that was still healthy.
 - The agent supervises the spectrum detector. The drone service has its own simple health check.
+
+---
+
+**Disclaimer:** for education and research only, not for operational use. See the [full disclaimer](../README.md#disclaimer).

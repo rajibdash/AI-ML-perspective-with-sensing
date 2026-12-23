@@ -1274,3 +1274,7 @@ These are the 129 references from the paper that this file cites, with the paper
 | [265] | Generative AI-Empowered Resilient Adaptive ISAC Against Adversarial Machine Learning Attacks | 2025 | [10.1109/tvt.2025.3583924](https://doi.org/10.1109/tvt.2025.3583924) |
 | [269] | Large wireless localization model (LWLM): A foundation model for positioning in 6G networks | 2025 | – |
 | [270] | A Foundation Model for Wireless Technology Recognition and Localization Tasks | 2025 | [10.1109/ojcoms.2025.3636436](https://doi.org/10.1109/ojcoms.2025.3636436) |
+
+---
+
+**Disclaimer:** for education and research only, not for operational use. See the [full disclaimer](README.md#disclaimer).

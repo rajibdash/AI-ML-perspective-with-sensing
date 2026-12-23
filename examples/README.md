@@ -138,3 +138,7 @@ The model life cycle and the agent have their own [Operations Guide](../mlops/RE
 ## Limits
 
 The labs simplify reality: one antenna, no multipath, and errors with a simple shape. Use them to understand the behavior, not to plan coverage. The paper lists all [threats to validity](../PAPER.md#10-threats-to-validity).
+
+---
+
+**Disclaimer:** for education and research only, not for operational use. See the [full disclaimer](../README.md#disclaimer).

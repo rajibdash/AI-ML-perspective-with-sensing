@@ -27,6 +27,7 @@
   <a href="#key-findings">Findings</a> •
   <a href="#repository-structure">Files</a> •
   <a href="#topics">Topics</a> •
+  <a href="#disclaimer">Disclaimer</a> •
   <a href="PAPER.md"><b>Research paper</b></a> •
   <a href="ARCHITECTURE-GUIDE.md"><b>Architecture guide</b></a> •
   <a href="AI-ML-Sensing-for-5G-6G-RAN.md"><b>Research summary</b></a>
@@ -227,26 +228,58 @@ python -m mlops.run_demo
 
 ## Topics
 
-<p>
-  <a href="https://github.com/topics/5g"><code>5g</code></a>
-  <a href="https://github.com/topics/6g"><code>6g</code></a>
-  <a href="https://github.com/topics/ran"><code>ran</code></a>
-  <a href="https://github.com/topics/3gpp"><code>3gpp</code></a>
-  <a href="https://github.com/topics/telecommunications"><code>telecommunications</code></a>
-  <a href="https://github.com/topics/wireless-communication"><code>wireless-communication</code></a>
-  <a href="https://github.com/topics/isac"><code>isac</code></a>
-  <a href="https://github.com/topics/integrated-sensing-and-communication"><code>integrated-sensing-and-communication</code></a>
-  <a href="https://github.com/topics/wireless-sensing"><code>wireless-sensing</code></a>
-  <a href="https://github.com/topics/spectrum-sensing"><code>spectrum-sensing</code></a>
-  <a href="https://github.com/topics/radar"><code>radar</code></a>
-  <a href="https://github.com/topics/machine-learning"><code>machine-learning</code></a>
-  <a href="https://github.com/topics/deep-learning"><code>deep-learning</code></a>
-  <a href="https://github.com/topics/artificial-intelligence"><code>artificial-intelligence</code></a>
-  <a href="https://github.com/topics/signal-processing"><code>signal-processing</code></a>
-  <a href="https://github.com/topics/beamforming"><code>beamforming</code></a>
-  <a href="https://github.com/topics/software-architecture"><code>software-architecture</code></a>
-  <a href="https://github.com/topics/o-ran"><code>o-ran</code></a>
-</p>
+Topics are GitHub labels that group projects on the same subject. Use this section in two ways:
+
+- **Explore other projects:** a link in the first column opens GitHub's list of public repositories with that label.
+- **Find it here:** a link in the last column opens the part of this repository that covers the subject.
+
+### Mobile networks
+
+| Topic on GitHub | What it means | In this repository |
+|---|---|---|
+| [`5g`](https://github.com/topics/5g) | Fifth-generation mobile networks | [3GPP work items](AI-ML-Sensing-for-5G-6G-RAN.md#13-official-3gpp-work-items-and-mapping) |
+| [`6g`](https://github.com/topics/6g) | The next generation, now being studied | [Open challenges](AI-ML-Sensing-for-5G-6G-RAN.md#9-open-challenges-and-standardization) |
+| [`ran`](https://github.com/topics/ran) | Radio access network: base stations and their software | [Combined system](AI-ML-Sensing-for-5G-6G-RAN.md#6-combining-the-functions-in-the-network) |
+| [`o-ran`](https://github.com/topics/o-ran) | Open RAN, with programmable network applications | [Where each model runs](ARCHITECTURE-GUIDE.md#adr-4-where-does-each-model-run) |
+| [`3gpp`](https://github.com/topics/3gpp) | The body that writes mobile network standards | [Service contract](ARCHITECTURE-GUIDE.md#3-the-service-contract) |
+| [`telecommunications`](https://github.com/topics/telecommunications) | The wider industry | [Key messages](AI-ML-Sensing-for-5G-6G-RAN.md#1-key-messages) |
+| [`wireless-communication`](https://github.com/topics/wireless-communication) | Sending data by radio | [Implementation](AI-ML-Sensing-for-5G-6G-RAN.md#7-implementation) |
+
+### Sensing and signals
+
+| Topic on GitHub | What it means | In this repository |
+|---|---|---|
+| [`isac`](https://github.com/topics/isac) | Integrated sensing and communication, the core subject here | [The idea in five minutes](ARCHITECTURE-GUIDE.md#1-the-idea-in-five-minutes) |
+| [`integrated-sensing-and-communication`](https://github.com/topics/integrated-sensing-and-communication) | The same subject under its full name | [Research paper](PAPER.md) |
+| [`wireless-sensing`](https://github.com/topics/wireless-sensing) | Using radio waves to observe surroundings | [Object sensing](AI-ML-Sensing-for-5G-6G-RAN.md#4-object-sensing-radar-like-isac) |
+| [`spectrum-sensing`](https://github.com/topics/spectrum-sensing) | Finding out whether a channel is in use | [Lab 2](ARCHITECTURE-GUIDE.md#lab-2-is-the-channel-free) |
+| [`radar`](https://github.com/topics/radar) | Measuring distance and speed from echoes | [Lab 1](ARCHITECTURE-GUIDE.md#lab-1-find-the-drone) |
+| [`drone-detection`](https://github.com/topics/drone-detection) | The main use case in this repository | [Systems engineering inputs](PAPER.md#4-systems-engineering-inputs) |
+| [`ofdm`](https://github.com/topics/ofdm) | The signal type used in 5G and in both labs | [Code Guide](examples/README.md) |
+| [`beamforming`](https://github.com/topics/beamforming) | Steering radio energy in a chosen direction | [Functions A1 and A7](AI-ML-Sensing-for-5G-6G-RAN.md#2-master-list-of-aiml-supported-sensing-functions) |
+| [`signal-processing`](https://github.com/topics/signal-processing) | Turning raw samples into information | [Experimental setup](PAPER.md#6-experimental-setup) |
+
+### AI and software
+
+| Topic on GitHub | What it means | In this repository |
+|---|---|---|
+| [`machine-learning`](https://github.com/topics/machine-learning) | Models that learn from data | [Methods and inputs](AI-ML-Sensing-for-5G-6G-RAN.md#3-why-aiml-and-which-method-for-what) |
+| [`deep-learning`](https://github.com/topics/deep-learning) | Neural networks, covered in the research summary only | [Model architectures](AI-ML-Sensing-for-5G-6G-RAN.md#33-architectures) |
+| [`mlops`](https://github.com/topics/mlops) | Releasing, monitoring and replacing models | [Operations Guide](mlops/README.md) |
+| [`software-architecture`](https://github.com/topics/software-architecture) | Structuring a system and its decisions | [Design decisions](ARCHITECTURE-GUIDE.md#4-design-decisions) |
+
+## Disclaimer
+
+This repository is for **education and research**. Please read these points before you rely on it.
+
+- **Not for operational use.** The code is a teaching model. Do not use it for air traffic, security, emergency or other safety-critical decisions.
+- **Simulated results.** All experiments use synthetic data. Real networks will give different numbers.
+- **Not peer reviewed.** The [paper](PAPER.md) is a preprint. Items marked *interpretation* are opinions, not established facts.
+- **Not an official source.** This is an independent work. It is not published or endorsed by 3GPP, ETSI, IEEE, the O-RAN ALLIANCE or any company named here. Always check the original documents.
+- **Information can become outdated.** Standards and work item status reflect December 2026.
+- **Laws apply to you.** Transmitting radio signals may need a licence, and sensing people or property may be restricted by privacy law. Nothing here is legal advice.
+- **AI assistance.** An AI assistant (Claude, Anthropic) helped with sources, code and text. Errors are possible; please report them as a [GitHub issue](https://github.com/rajibdash/AI-ML-perspective-with-sensing/issues).
+- **No warranty.** The content is provided "as is" under the [MIT License](LICENSE). Product names and trademarks belong to their owners.
 
 ## Source and License
 

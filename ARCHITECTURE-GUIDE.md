@@ -450,3 +450,7 @@ The same paper reports **gaps in detection**, partly when the drone's speed towa
 | **S7** | NVIDIA, [Aerial ISAC SDK v1.1.0](https://nvidia.github.io/aerial-isac-sdk/v1.1.0/README.html) | Vendor documentation |
 
 The E3 interface, sensing dApps and the life cycle design in S2 and S3 are proposals, not approved O-RAN or 3GPP specifications. For the experiments behind the calibration advice, see the [research paper](PAPER.md). For the science behind the methods, see the [full research summary](AI-ML-Sensing-for-5G-6G-RAN.md).
+
+---
+
+**Disclaimer:** for education and research only, not for operational use. See the [full disclaimer](README.md#disclaimer).
