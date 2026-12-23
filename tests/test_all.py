@@ -14,10 +14,12 @@ import numpy as np
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT / "examples"))
+sys.path.insert(0, str(ROOT / "tools"))
 
 import lab1_range_doppler as l1
 import lab2_spectrum_sensing as l2
 import paper_experiments as pe
+from build_pdf import fingerprint
 
 
 def rng(seed=0):
@@ -160,6 +162,10 @@ class PaperNumbers(unittest.TestCase):
                 v = [r["phases"][phase][key] for r in runs]
                 want = "Suspended" if None in v else f"{100 * np.mean(v):.1f} ± {100 * np.std(v, ddof=1):.1f}"
                 self.assertEqual(cell.strip(), want)
+
+    def test_pdf_is_up_to_date(self):
+        """PAPER.pdf was built from the present PAPER.md and figures. If not, run tools/build_pdf.py."""
+        self.assertIn(fingerprint().encode(), (ROOT / "PAPER.pdf").read_bytes())
 
     def test_headline_counts(self):
         """The counts quoted in section 7.1 match the stored results."""

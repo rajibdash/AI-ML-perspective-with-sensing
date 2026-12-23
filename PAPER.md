@@ -174,15 +174,15 @@ The performance values are those of TS 22.137, category 1, as condensed in the [
 ```mermaid
 flowchart TB
     AF["Application (AF)"]
-    subgraph CORE["Service plane: 3GPP specification"]
+    subgraph CORE["Service plane (3GPP)"]
         NEF["NEF<br/>exposure and authorization"]
         SENF["SenF<br/>select, process, expose"]
     end
-    subgraph LIFE["Life cycle plane: research proposal"]
+    subgraph LIFE["Life cycle plane (research)"]
         SMO["SMO and rApps<br/>train, deploy, monitor"]
         RIC["Near-RT RIC xApps<br/>multi-site fusion"]
     end
-    subgraph SITE["Signal plane: radio site"]
+    subgraph SITE["Signal plane (site)"]
         GNB["gNB<br/>sensing entity"]
         DAPP["Sensing dApp<br/>signal processing"]
         CAL["Calibration monitor<br/>added by this paper"]

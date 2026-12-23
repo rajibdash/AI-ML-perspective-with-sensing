@@ -129,9 +129,9 @@ More bandwidth $B$ separates objects that are close together. A longer observati
 | **Lab 2** (4 tests) | Noise power and SNR, the cyclic prefix, that drift changes energy only, repeatable training |
 | **Operations** (20 tests) | Release gates, catalog rules, each agent decision, permissions, alerts and fault reports |
 | **Documentation** (1 test) | Every class, function and method has a description, and every source file names its author |
-| **Paper numbers** (5 tests) | Tables 7, 8 and 10 and the headline counts in the paper match `results.json`, and one stored result is computed again from scratch |
+| **Paper numbers** (6 tests) | Tables 7, 8 and 10 and the headline counts in the paper match `results.json`, one stored result is computed again from scratch, and the PDF matches the present text |
 
-If you change an experiment, run `paper_experiments.py` and `paper_figures.py` again. The paper tests then fail until the text matches the new results. The PDF is a separate export of `PAPER.md` and must be updated by hand.
+If you change an experiment, run `paper_experiments.py` and `paper_figures.py` again. The paper tests then fail until the text matches the new results. After any change to `PAPER.md`, rebuild the PDF with `python tools/build_pdf.py`. It needs Google Chrome, an internet connection and the package `pypdf`. A test fails while the PDF is out of date.
 
 The model life cycle and the agent have their own [Operations Guide](../mlops/README.md).
 

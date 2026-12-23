@@ -70,12 +70,12 @@ Two bodies of work fit together. 3GPP defines **how a customer asks for sensing*
 ```mermaid
 flowchart TB
     AF["Application (AF)<br/>drone alert service"]
-    subgraph CORE["5G core: standardized by 3GPP"]
+    subgraph CORE["5G core (3GPP)"]
         NEF["NEF<br/>gateway for outside apps"]
         SENF["SenF<br/>authorize, select, process, expose"]
         NRF["NRF<br/>service registry"]
     end
-    subgraph CTRL["Control and life cycle: research proposal"]
+    subgraph CTRL["Control plane (research)"]
         SMO["SMO and rApps<br/>train, catalog, deploy, monitor"]
         RIC["Near-RT RIC xApps<br/>combine several sites"]
     end

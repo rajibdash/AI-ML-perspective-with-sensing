@@ -204,6 +204,8 @@ AI-ML-perspective-with-sensing/
 ├── tests/
 │   ├── test_all.py                    Labs, experiments, paper numbers
 │   └── test_mlops.py                  Models, catalog, agent, service
+├── tools/
+│   └── build_pdf.py                   Builds PAPER.pdf from PAPER.md
 ├── figures/                           All plots
 ├── results/                           Stored results behind the plots
 ├── requirements.txt                   NumPy and Matplotlib

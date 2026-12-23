@@ -233,7 +233,7 @@ class Documentation(unittest.TestCase):
 
     def test_everything_has_a_description_and_author(self):
         """Every module names its author, and every class, function and method has a docstring."""
-        for path in [p for d in ("examples", "mlops", "tests") for p in (ROOT / d).glob("*.py")]:
+        for path in [p for d in ("examples", "mlops", "tests", "tools") for p in (ROOT / d).glob("*.py")]:
             tree = ast.parse(path.read_text(encoding="utf-8"))
             self.assertIn("Author: Rajib Dash", ast.get_docstring(tree) or "", path.name)
             for node in ast.walk(tree):
